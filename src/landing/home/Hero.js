@@ -10,8 +10,8 @@ function Hero() {
     
     // Specific credentials for YouTube access
     const validCredentials = {
-        email: 'xyz@gmail.com',
-        password: '123'
+        email: 'rohananilkhachane@gmail.com',
+        password: 'Rohan@2003'
     };
 
     const handleChange = (e) => {
@@ -148,21 +148,6 @@ function Hero() {
                                     </button>
                                 </form>
 
-                                {/* Demo Credentials */}
-                                <div className='text-center mt-4 p-3 bg-light rounded' style={{ borderRadius: '10px' }}>
-                                    <small className='text-muted fw-semibold'>
-                                        Specific Credentials for YouTube Access:
-                                    </small>
-                                    <br />
-                                    <small className='text-dark'>
-                                        <strong>Email:</strong> xyz@gmail.com &nbsp;|&nbsp; 
-                                        <strong>Password:</strong> 123
-                                    </small>
-                                    <br />
-                                    <small className='text-success fw-bold'>
-                                        ✅ These credentials will open YouTube
-                                    </small>
-                                </div>
 
                                 {/* Terms */}
                                 <div className='text-center mt-3'>
